@@ -1,0 +1,10 @@
+backend,embedding_model,chunk_size,overlap,num_chunks,k,precision_at_k,recall_at_k,hit_rate_at_k,mrr,ood_mean_top_score
+hash,hash-offline,150,0,696,5,0.1257,0.3571,0.4571,0.2695,0.4747
+hash,hash-offline,150,60,1156,5,0.1543,0.3714,0.4857,0.3595,0.4902
+hash,hash-offline,150,120,3463,5,0.2057,0.3,0.4,0.3167,0.5014
+hash,hash-offline,300,0,349,5,0.0914,0.3143,0.3714,0.2352,0.4883
+hash,hash-offline,300,60,436,5,0.1143,0.3571,0.4286,0.29,0.4831
+hash,hash-offline,300,120,580,5,0.1429,0.3286,0.4286,0.3043,0.4786
+hash,hash-offline,600,0,176,5,0.12,0.4571,0.5143,0.3329,0.4745
+hash,hash-offline,600,60,196,5,0.1029,0.3286,0.4,0.2514,0.4762
+hash,hash-offline,600,120,220,5,0.1314,0.4,0.4571,0.309,0.4752

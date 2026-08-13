@@ -1,0 +1,5 @@
+streamlit>=1.40
+faiss-cpu>=1.8
+numpy>=1.26
+pypdf>=4.0
+openai>=1.50

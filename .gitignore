@@ -1,0 +1,22 @@
+# Secrets — never commit
+.streamlit/secrets.toml
+.env
+
+# Virtualenvs
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Build artifacts — rebuilt at startup, and large
+rag-qa/index/
+rag-qa/eval/.embed_cache/
+
+# Paper PDFs — 12 MB, and app.py re-downloads them from arXiv on first run
+rag-qa/data/*.pdf
+
+# Local tooling config
+.claude/
+
+# macOS
+.DS_Store

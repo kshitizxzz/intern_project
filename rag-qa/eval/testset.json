@@ -1,0 +1,197 @@
+[
+ {
+  "question": "Why is the dot product in scaled dot-product attention divided by the square root of d_k?",
+  "expected_source": "1706.03762.pdf",
+  "expected_pages": [4]
+ },
+ {
+  "question": "How many parallel attention heads does the Transformer base model use?",
+  "expected_source": "1706.03762.pdf",
+  "expected_pages": [5]
+ },
+ {
+  "question": "What does multi-head attention let the model do that a single attention head cannot?",
+  "expected_source": "1706.03762.pdf",
+  "expected_pages": [5]
+ },
+ {
+  "question": "How does the Transformer inject information about token order into the model?",
+  "expected_source": "1706.03762.pdf",
+  "expected_pages": [6]
+ },
+ {
+  "question": "What BLEU score did the big Transformer achieve on WMT 2014 English-to-German?",
+  "expected_source": "1706.03762.pdf",
+  "expected_pages": [1, 8]
+ },
+ {
+  "question": "What hardware was the Transformer trained on and for how long?",
+  "expected_source": "1706.03762.pdf",
+  "expected_pages": [7, 8]
+ },
+ {
+  "question": "What label smoothing value was used when training the Transformer?",
+  "expected_source": "1706.03762.pdf",
+  "expected_pages": [8]
+ },
+ {
+  "question": "How does the Transformer learning rate schedule change over the course of training?",
+  "expected_source": "1706.03762.pdf",
+  "expected_pages": [7]
+ },
+ {
+  "question": "What happened to model quality when the attention key size d_k was reduced?",
+  "expected_source": "1706.03762.pdf",
+  "expected_pages": [9]
+ },
+ {
+  "question": "What fraction of WordPiece tokens does BERT mask during pre-training?",
+  "expected_source": "1810.04805.pdf",
+  "expected_pages": [4]
+ },
+ {
+  "question": "When BERT selects a token for masking, what three things can it replace that token with?",
+  "expected_source": "1810.04805.pdf",
+  "expected_pages": [4, 12]
+ },
+ {
+  "question": "What second pre-training task does BERT use alongside the masked language model?",
+  "expected_source": "1810.04805.pdf",
+  "expected_pages": [2, 13]
+ },
+ {
+  "question": "What tokenizer and vocabulary size does BERT use?",
+  "expected_source": "1810.04805.pdf",
+  "expected_pages": [4]
+ },
+ {
+  "question": "How many parameters do BERT-base and BERT-large have?",
+  "expected_source": "1810.04805.pdf",
+  "expected_pages": [3, 8]
+ },
+ {
+  "question": "What GLUE score did BERT-large reach and what did it beat?",
+  "expected_source": "1810.04805.pdf",
+  "expected_pages": [1, 6]
+ },
+ {
+  "question": "What is the effect of removing the next sentence prediction task from BERT?",
+  "expected_source": "1810.04805.pdf",
+  "expected_pages": [8]
+ },
+ {
+  "question": "What are the two components of the RAG architecture?",
+  "expected_source": "2005.11401.pdf",
+  "expected_pages": [2]
+ },
+ {
+  "question": "What is the difference between RAG-Sequence and RAG-Token?",
+  "expected_source": "2005.11401.pdf",
+  "expected_pages": [3]
+ },
+ {
+  "question": "Which seq2seq model does RAG use as its generator?",
+  "expected_source": "2005.11401.pdf",
+  "expected_pages": [2, 3]
+ },
+ {
+  "question": "How is the Wikipedia corpus split up for the RAG document index, and how many documents result?",
+  "expected_source": "2005.11401.pdf",
+  "expected_pages": [4]
+ },
+ {
+  "question": "What search problem does finding the top-k documents reduce to in RAG, and why is it tractable?",
+  "expected_source": "2005.11401.pdf",
+  "expected_pages": [3]
+ },
+ {
+  "question": "What does RAG call its parametric memory and its non-parametric memory?",
+  "expected_source": "2005.11401.pdf",
+  "expected_pages": [2, 3]
+ },
+ {
+  "question": "How many parameters does GPT-3 have?",
+  "expected_source": "2005.14165.pdf",
+  "expected_pages": [1, 5]
+ },
+ {
+  "question": "How do zero-shot, one-shot, and few-shot settings differ in the GPT-3 paper?",
+  "expected_source": "2005.14165.pdf",
+  "expected_pages": [4, 5]
+ },
+ {
+  "question": "What are the number of layers and the model dimension of the largest GPT-3 model?",
+  "expected_source": "2005.14165.pdf",
+  "expected_pages": [8]
+ },
+ {
+  "question": "What is GPT-3's context window size, and how does it limit few-shot prompting?",
+  "expected_source": "2005.14165.pdf",
+  "expected_pages": [6]
+ },
+ {
+  "question": "Why does training on Common Crawl create a test set contamination risk?",
+  "expected_source": "2005.14165.pdf",
+  "expected_pages": [6]
+ },
+ {
+  "question": "What is a chain of thought?",
+  "expected_source": "2201.11903.pdf",
+  "expected_pages": [2]
+ },
+ {
+  "question": "How many chain-of-thought exemplars were used to prompt PaLM 540B on GSM8K?",
+  "expected_source": "2201.11903.pdf",
+  "expected_pages": [1, 3]
+ },
+ {
+  "question": "At roughly what model scale does chain-of-thought prompting start to help?",
+  "expected_source": "2201.11903.pdf",
+  "expected_pages": [4]
+ },
+ {
+  "question": "What did smaller models produce when prompted with chains of thought?",
+  "expected_source": "2201.11903.pdf",
+  "expected_pages": [4]
+ },
+ {
+  "question": "What does ReAct interleave, and what is the claimed benefit?",
+  "expected_source": "2210.03629.pdf",
+  "expected_pages": [1, 2]
+ },
+ {
+  "question": "Which problems in chain-of-thought reasoning does ReAct address by calling a Wikipedia API?",
+  "expected_source": "2210.03629.pdf",
+  "expected_pages": [1, 2]
+ },
+ {
+  "question": "Which four benchmarks is ReAct evaluated on?",
+  "expected_source": "2210.03629.pdf",
+  "expected_pages": [1, 3]
+ },
+ {
+  "question": "How does ReAct perform against imitation and reinforcement learning methods on ALFWorld and WebShop?",
+  "expected_source": "2210.03629.pdf",
+  "expected_pages": [1]
+ },
+ {
+  "question": "What is the airspeed velocity of an unladen swallow?",
+  "expected_source": null,
+  "expected_pages": []
+ },
+ {
+  "question": "What are the light-dependent reactions of photosynthesis?",
+  "expected_source": null,
+  "expected_pages": []
+ },
+ {
+  "question": "How do I file a US federal tax extension?",
+  "expected_source": null,
+  "expected_pages": []
+ },
+ {
+  "question": "What were the main causes of the French Revolution?",
+  "expected_source": null,
+  "expected_pages": []
+ }
+]
